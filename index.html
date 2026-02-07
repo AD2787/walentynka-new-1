@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Dla Miśki ❤️</title>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<style>
+  body {
+    background: linear-gradient(to bottom, #ffd6e0, #ffe0b2);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+    overflow: hidden;
+  }
+
+  h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 22px;
+    margin-bottom: 40px;
+  }
+
+  button {
+    font-size: 20px;
+    padding: 12px 24px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    transition: transform 0.2s;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+  }
+
+  #no {
+    position: absolute;
+  }
+
+  /* MISIO ANIMACJA */
+  #bear {
+    width: 200px;
+    margin: 0 auto 20px auto;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Animacja misia z Lottie (musisz pobrać JSON i nazwać misiowe.json) -->
+  <lottie-player
+      id="bear"
+      src="misiowe.json"
+      background="transparent"
+      speed="1"
+      style="width: 200px; height: 200px; margin: 0 auto;"
+      loop
+      autoplay>
+  </lottie-player>
+
+  <h1>Misia… czy zostaniesz moją Walentynką ❤️?</h1>
+
+  <button onclick="alert('TAAAAAK!!! 😄❤️')">TAK 🥰</button>
+  <button id="no">NIE 😿</button>
+
+<script>
+  // Efekt uciekającego przycisku NIE
+  const no = document.getElementById("no");
+  no.addEventListener("mouseover", () => {
+    no.style.top = Math.random() * 80 + "vh";
+    no.style.left = Math.random() * 80 + "vw";
+  });
+</script>
+
+</body>
+</html>
